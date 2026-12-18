@@ -69,7 +69,7 @@ rm -rf .storybook/.cache
 ### Reinstall:
 ```bash
 rm -rf node_modules
-npm install
+corepack pnpm install
 ```
 
 ## 📚 Documentation

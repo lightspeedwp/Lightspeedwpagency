@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- **Dependency Management — December 18, 2026:** 🔒 Committed `pnpm-lock.yaml` (pnpm 12.30.1), pinned the package manager, moved the Vite override into `pnpm-workspace.yaml`, added `.gitignore`, and updated `tw-animate-css` to 1.5.0.
+
 ### Added
 - **Fix Triggers — March 18, 2026:** 🔧 New prompt category for automated code fixes
   - **Fix Orchestrator:** `/prompts/fix.md` — Master trigger to run all fix sub-prompts
